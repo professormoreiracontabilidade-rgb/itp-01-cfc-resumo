@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumo Completo - NBC ITP 01 (Apuração de Haveres)</title>
+    <style>
+        :root {
+            --primary: #0f2c59;
+            --secondary: #1d5b79;
+            --accent: #dac0a3;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text: #1e293b;
+            --muted: #64748b;
+            --border: #e2e8f0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.65;
+            color: var(--text);
+            background-color: var(--bg);
+            margin: 0;
+            padding: 24px;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: #ffffff;
+            padding: 32px;
+            border-radius: 12px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 12px rgba(15, 44, 89, 0.15);
+        }
+
+        header .badge {
+            display: inline-block;
+            background-color: rgba(255, 255, 255, 0.2);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2rem;
+            line-height: 1.2;
+        }
+
+        header p {
+            margin: 8px 0 0;
+            font-size: 1.05rem;
+            opacity: 0.9;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.35rem;
+            margin-top: 0;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--border);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 16px;
+            margin-top: 12px;
+        }
+
+        .sub-box {
+            background-color: #f1f5f9;
+            border-left: 4px solid var(--secondary);
+            padding: 16px;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .sub-box h3 {
+            margin: 0 0 6px;
+            font-size: 1.05rem;
+            color: var(--primary);
+        }
+
+        .sub-box p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        .alert-box {
+            background-color: #fffbeb;
+            border-left: 4px solid #d97706;
+            padding: 16px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+        }
+
+        .alert-box strong {
+            color: #b45309;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 14px;
+            font-size: 0.95rem;
+        }
+
+        th, td {
+            border: 1px solid var(--border);
+            padding: 12px 14px;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: var(--primary);
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        ul {
+            margin: 10px 0 0;
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .tag-ref {
+            display: inline-block;
+            background: #e2e8f0;
+            color: #334155;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            margin: 3px 3px 3px 0;
+            font-family: monospace;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.85rem;
+            margin-top: 32px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <span class="badge">CFC • DOU 28/11/2025 (Pág. 419)</span>
+        <h1>NBC ITP 01 — Apuração de Haveres</h1>
+        <p>Interpretação Técnica Geral sobre procedimentos contábeis na dissolução total ou parcial de sociedades (Aprovada em 13/11/2025).</p>
+    </header>
+
+    <!-- 1. OBJETIVO E CONCEITOS -->
+    <section class="card">
+        <h2>1. Objetivo, Alcance e Definições (Itens 1 a 5)</h2>
+        <p>Estabelece regras técnico-científicas para identificar, mensurar e quantificar o valor patrimonial devido a sócios, acionistas ou terceiros interessados na <strong>dissolução total ou parcial</strong> de sociedades (empresárias ou não empresárias, personificadas ou não).</p>
+        
+        <div class="grid-2">
+            <div class="sub-box">
+                <h3>Apuração Judicial</h3>
+                <p>Realizada em processos que tramitam no Poder Judiciário.</p>
+            </div>
+            <div class="sub-box">
+                <h3>Apuração Extrajudicial</h3>
+                <p>Ocorre de forma voluntária entre as partes, via procedimento arbitral ou qualquer outro meio extrajudicial.</p>
+            </div>
+        </div>
+        <p style="margin-top: 14px; font-size: 0.92rem; color: var(--muted);">
+            <strong>Obrigatória:</strong> Deve ser adotada por todos os profissionais e empresas contábeis, independentemente da forma processual.
+        </p>
+    </section>
+
+    <!-- 2. PRINCÍPIOS GERAIS -->
+    <section class="card">
+        <h2>2. Princípios Gerais da Apuração (Item 6)</h2>
+        <div class="grid-2">
+            <div class="sub-box">
+                <h3>Transparência</h3>
+                <p>Garantia de clareza, rastreabilidade e acessibilidade das informações a todos os envolvidos.</p>
+            </div>
+            <div class="sub-box">
+                <h3>Equidade</h3>
+                <p>Aplicação técnica com imparcialidade e respeito no tratamento de todos os sócios ou interessados.</p>
+            </div>
+            <div class="sub-box">
+                <h3>Fidedignidade</h3>
+                <p>Obediência às NBCs para refletir com confiabilidade o patrimônio na data-base definida.</p>
+            </div>
+            <div class="sub-box">
+                <h3>Legalidade</h3>
+                <p>Observância estrita das legislações vigentes à época da apuração dos haveres.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. MÉTODOS APLICÁVEIS -->
+    <section class="card">
+        <h2>3. Planejamento e Métodos de Avaliação (Itens 7 a 10)</h2>
+        <p>Aplica-se o rito da <strong>NBC TP 01 (Perícia Contábil)</strong>. O perito deve seguir o critério previsto no contrato social, decisão judicial ou acordo entre as partes.</p>
+
+        <div class="alert-box">
+            <strong>Regra de Ouro (Item 10):</strong> Na ausência de definição expressa no contrato ou na decisão, o perito contábil deverá adotar o <strong>Balanço de Determinação</strong>. Caso não seja possível aplicar o método ajustado pelas partes, o perito deve fundamentar tecnicamente a escolha alternativa.
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 28%;">Método</th>
+                    <th>Conceito e Quando Aplicar</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Balanço de Determinação (BD)</strong><br><em>(Regra geral na omissão)</em></td>
+                    <td>Apuração de todos os bens e direitos do ativo (tangíveis e intangíveis) e de todo o passivo a <strong>preço de saída</strong>. Aplicável preferencialmente em situações de dissenso entre sócios.</td>
+                </tr>
+                <tr>
+                    <td><strong>Valor Patrimonial Contábil (VPC)</strong></td>
+                    <td>Comparação entre ativos e passivos escriturados em Balanço Patrimonial na data da resolução, quando aceitos pelos sócios como valores de saída.</td>
+                </tr>
+                <tr>
+                    <td><strong>Fluxo de Caixa Descontado (FCD)</strong></td>
+                    <td>Projeção do valor presente dos fluxos de caixa futuros ajustados por taxa de desconto. Indicado quando há dados confiáveis, ativos intangíveis relevantes ou alto potencial de crescimento.</td>
+                </tr>
+                <tr>
+                    <td><strong>Múltiplos de Mercado (MM)</strong></td>
+                    <td>Avaliação comparativa com empresas do mesmo setor utilizando múltiplos financeiros adequados, quando houver padrões e dados comparáveis.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- 4. DEMONSTRAÇÕES E NOTAS EXPLICATIVAS -->
+    <section class="card">
+        <h2>4. Demonstrações Contábeis e Notas Explicativas (Itens 11 a 13)</h2>
+        <p>Os relatórios que instrumentalizam a apuração consistem em:</p>
+        <ul>
+            <li><strong>Balanço Patrimonial (Especial / de Determinação):</strong> Evidencia ativos, passivos e PL na data-base da apuração.</li>
+            <li><strong>Demonstração do Fluxo de Caixa (DFC):</strong> Avalia a geração e uso de caixa, seguindo os requisitos da <strong>NBC TG 03</strong>.</li>
+            <li><strong>Demonstração dos Múltiplos de Mercado:</strong> Comparativo dos indicadores financeiros com pares do setor.</li>
+            <li><strong>Demonstrações Específicas:</strong> Estruturas próprias definidas em contrato ou homologadas em autocomposição (exige justificativa e comprovação de aderência à ITP 01 e NBC TP 01 em nota explicativa).</li>
+        </ul>
+
+        <h3 style="font-size: 1.05rem; color: var(--primary); margin-top: 18px;">Conteúdo Mínimo das Notas Explicativas (Item 12):</h3>
+        <ul>
+            <li>Critério adotado para a apuração dos haveres;</li>
+            <li>Tipo e estrutura das demonstrações apresentadas;</li>
+            <li>Critérios e ajustes aplicados na avaliação de ativos, passivos e variáveis de fluxo;</li>
+            <li>Parâmetros de materialidade e relevância utilizados.</li>
+        </ul>
+    </section>
+
+    <!-- 5. CONTINUIDADE E LAUDO -->
+    <section class="card">
+        <h2>5. Continuidade Operacional e Laudo Pericial (Itens 14 e 15)</h2>
+        <div class="grid-2">
+            <div class="sub-box">
+                <h3>Premissa de Continuidade</h3>
+                <p>Diferente da <strong>NBC TG 900 (Entidades em Liquidação)</strong>, a apuração de haveres pressupõe que a sociedade <strong>continuará operando</strong>. As demonstrações seguem as regras de entidades em continuidade.</p>
+            </div>
+            <div class="sub-box">
+                <h3>Laudo e Parecer Técnico</h3>
+                <p>Tanto o Laudo Pericial Contábil quanto o Parecer Técnico Contábil devem seguir rigorosamente as delimitações formais da <strong>NBC TP 01</strong>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. BASE NORMATIVA -->
+    <section class="card">
+        <h2>6. Normas Correlatas Citadas na ITP 01</h2>
+        <div>
+            <span class="tag-ref">Decreto-Lei 9.295/46</span>
+            <span class="tag-ref">NBC TP 01 (Perícia)</span>
+            <span class="tag-ref">NBC PP 01 e PP 02</span>
+            <span class="tag-ref">NBC PG 01, 12, 100, 300</span>
+            <span class="tag-ref">NBC TG 900 (Liquidação)</span>
+            <span class="tag-ref">NBC TG 03 (DFC)</span>
+            <span class="tag-ref">CTG 2002 (Laudo de Avaliação)</span>
+            <span class="tag-ref">Resolução CFC 1.640/2020</span>
+        </div>
+    </section>
+
+    <footer>
+        Resumo estruturado com base no texto oficial da NBC ITP Nº 001, de 13/11/2025 (DOU 28/11/2025) • Vigência imediata na data de publicação.
+    </footer>
+
+</div>
+
+</body>
+</html>
